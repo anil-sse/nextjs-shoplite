@@ -17,9 +17,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Shoplite — Simple, fast shopping",
+  title: "Shop lite — Simple, fast shopping",
   description:
-    "Shoplite is a lightweight Next.js storefront. Browse products, filter by category, add to cart and check out — powered by dummyJSON.",
+    "Shop lite is a lightweight Next.js storefront. Browse products, filter by category, add to cart and check out — powered by dummyJSON.",
 };
 
 export default function RootLayout({
